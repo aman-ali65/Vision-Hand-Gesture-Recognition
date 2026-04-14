@@ -1,9 +1,13 @@
+<div align="center">
+
 # Vision Hand Gesture Recognition
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-Web_App-000000?logo=flask&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand_Tracking-FF6F00)
+
+</div>
 
 Real-time hand gesture recognition project that combines Flask, OpenCV, and MediaPipe to detect hand landmarks, count fingers, and classify simple gestures directly from a webcam stream.
 
